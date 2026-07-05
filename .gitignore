@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (credentials, sessions, logs — these are at ~/.wechat-claude-code/ not in repo)
+*.log
+
+# Test coverage
+coverage/
+
+# Temp files
+*.tmp
+tmp/
